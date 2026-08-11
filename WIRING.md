@@ -1,5 +1,7 @@
 # Wiring — Logitech wheel → ESP32‑S3 USB host
 
+<p align="center"><img src="wiring.svg" alt="Wiring diagram: Logitech wheel USB to ESP32-S3, 5V injected on VBUS, common ground" width="100%"></p>
+
 An ESP32‑S3's native USB can act as a **host**, but it does **not** provide bus power. A Logitech wheel is a hungry USB device (motors, LEDs), so you must **inject 5V onto the wheel's VBUS yourself** and share a common ground. That's the whole trick.
 
 ```

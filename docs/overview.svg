@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 380" font-family="'Segoe UI', Helvetica, Arial, sans-serif">
+  <rect width="900" height="380" rx="16" fill="#f6f8fa"/>
+  <text x="450" y="42" text-anchor="middle" font-size="24" font-weight="700" fill="#1f2328">How it works</text>
+
+  <!-- value ribbon -->
+  <rect x="150" y="66" width="600" height="34" rx="17" fill="#ddf4ff" stroke="#54aeff" stroke-width="1.5"/>
+  <text x="450" y="88" text-anchor="middle" font-size="13.5" font-weight="600" fill="#0969da">⚡ Handles the Logitech native-mode switch (incl. the G923 PlayStation→PC switch) for you</text>
+
+  <!-- Stage 1: wheel -->
+  <rect x="40" y="150" width="180" height="150" rx="12" fill="#ffffff" stroke="#d0d7de" stroke-width="2"/>
+  <circle cx="130" cy="205" r="26" fill="none" stroke="#1f2328" stroke-width="6"/>
+  <circle cx="130" cy="205" r="5" fill="#1f2328"/>
+  <text x="130" y="262" text-anchor="middle" font-size="15" font-weight="700" fill="#1f2328">Logitech wheel</text>
+  <text x="130" y="282" text-anchor="middle" font-size="11" fill="#57606a">G29 / G923 / G27 …</text>
+
+  <!-- Stage 2: ESP32 + lib -->
+  <rect x="270" y="150" width="180" height="150" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+  <rect x="333" y="188" width="54" height="54" rx="6" fill="#161b22" stroke="#3fb950" stroke-width="2"/>
+  <text x="360" y="221" text-anchor="middle" font-size="13" font-weight="700" fill="#3fb950">S3</text>
+  <text x="360" y="262" text-anchor="middle" font-size="15" font-weight="700" fill="#e6edf3">ESP32-S3</text>
+  <text x="360" y="282" text-anchor="middle" font-size="11" fill="#8b949e">USB host · LogiWheelHost</text>
+
+  <!-- Stage 3: clean values -->
+  <rect x="500" y="150" width="180" height="150" rx="12" fill="#ffffff" stroke="#d0d7de" stroke-width="2"/>
+  <text x="590" y="182" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2328">LogiWheelInput</text>
+  <text x="516" y="208" font-size="12" fill="#1f2328"><tspan font-weight="700" fill="#0969da">steer</tspan>    −1 … +1</text>
+  <text x="516" y="230" font-size="12" fill="#1f2328"><tspan font-weight="700" fill="#0969da">throttle</tspan> 0 … 1</text>
+  <text x="516" y="252" font-size="12" fill="#1f2328"><tspan font-weight="700" fill="#0969da">brake</tspan>   0 … 1</text>
+  <text x="516" y="274" font-size="12" fill="#1f2328"><tspan font-weight="700" fill="#0969da">buttons</tspan> · hat · gear</text>
+
+  <!-- Stage 4: your project -->
+  <rect x="730" y="150" width="130" height="150" rx="12" fill="#fff3cd" stroke="#e0b400" stroke-width="2"/>
+  <text x="795" y="200" text-anchor="middle" font-size="15" font-weight="700" fill="#7a5b00">Your code</text>
+  <text x="795" y="226" text-anchor="middle" font-size="11" fill="#7a5b00">RC car · robot</text>
+  <text x="795" y="244" text-anchor="middle" font-size="11" fill="#7a5b00">sim · rover</text>
+  <text x="795" y="262" text-anchor="middle" font-size="11" fill="#7a5b00">servo · motor</text>
+
+  <!-- arrows -->
+  <g fill="#57606a">
+    <path d="M222 225 l24 0 l0 -6 l12 8 l-12 8 l0 -6 l-24 0 z"/>
+    <path d="M452 225 l24 0 l0 -6 l12 8 l-12 8 l0 -6 l-24 0 z"/>
+    <path d="M682 225 l24 0 l0 -6 l12 8 l-12 8 l0 -6 l-24 0 z"/>
+  </g>
+  <text x="234" y="214" text-anchor="middle" font-size="10" fill="#57606a">USB</text>
+  <text x="464" y="214" text-anchor="middle" font-size="10" fill="#57606a">parse</text>
+
+  <text x="450" y="344" text-anchor="middle" font-size="12" fill="#57606a">Header-only · MIT · built on EspUsbHost — plug in the wheel, read clean values.</text>
+</svg>

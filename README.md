@@ -6,6 +6,10 @@
 [![Arduino library](https://img.shields.io/badge/Arduino-library-00979D?logo=arduino&logoColor=white)](library.properties)
 [![Release](https://img.shields.io/github/v/tag/botsofcog/LogiWheelHost?label=version&color=orange)](https://github.com/botsofcog/LogiWheelHost/releases)
 
+<p align="center">
+  <img src="docs/hero.webp" alt="A Logitech racing wheel connected to an ESP32-S3 development board" width="100%">
+</p>
+
 > **Plug a Logitech racing wheel into an ESP32‑S3 and read it.** Clean, normalized steering, pedals, buttons and shifter — with the tricky Logitech native‑mode switch handled for you.
 
 Read a **Logitech Driving Force racing wheel** (G29, G923, G920, G27, G25, DFGT, Driving Force Pro) on an **ESP32‑S3** over **USB host**, and get clean, normalized inputs: steering `-1..+1`, pedals `0..1`, buttons, D‑pad, and optionally the H‑shifter gear.
@@ -18,6 +22,8 @@ MIT licensed. Header‑only. Built on the excellent [EspUsbHost](https://github.
 - 🕹️ **Whole Driving Force family** — G29 / G923 / G920 / G27 / G25 / DFGT / DFP
 - 💡 **G923 RPM LED bar** control in one call
 - 🪶 **Header‑only**, ~1 dependency (EspUsbHost), MIT
+
+<p align="center"><img src="docs/overview.svg" alt="How it works: wheel to ESP32-S3 to clean values to your code" width="100%"></p>
 
 ---
 
@@ -38,7 +44,9 @@ Anything in the Logitech Driving Force family (VID `0x046D`): **G29, G920, G923 
 - **5V injected onto the wheel's VBUS** — the S3 can't power a wheel.
 - A **common ground** between the S3 and the wheel's 5V supply.
 
-See **[WIRING.md](WIRING.md)** for the details.
+<p align="center"><img src="docs/wiring.svg" alt="Wiring: Logitech wheel USB to ESP32-S3 with 5V VBUS injection and common ground" width="92%"></p>
+
+See **[WIRING.md](WIRING.md)** for the full details.
 
 ## Install
 
