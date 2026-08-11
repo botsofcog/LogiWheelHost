@@ -1,8 +1,23 @@
 # LogiWheelHost
 
+[![Build](https://img.shields.io/github/actions/workflow/status/botsofcog/LogiWheelHost/compile.yml?branch=master&label=build&logo=githubactions&logoColor=white)](https://github.com/botsofcog/LogiWheelHost/actions/workflows/compile.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+[![Platform: ESP32-S3](https://img.shields.io/badge/platform-ESP32--S3-blue?logo=espressif&logoColor=white)](https://www.espressif.com/en/products/socs/esp32-s3)
+[![Arduino library](https://img.shields.io/badge/Arduino-library-00979D?logo=arduino&logoColor=white)](library.properties)
+[![Release](https://img.shields.io/github/v/tag/botsofcog/LogiWheelHost?label=version&color=orange)](https://github.com/botsofcog/LogiWheelHost/releases)
+
+> **Plug a Logitech racing wheel into an ESP32‑S3 and read it.** Clean, normalized steering, pedals, buttons and shifter — with the tricky Logitech native‑mode switch handled for you.
+
 Read a **Logitech Driving Force racing wheel** (G29, G923, G920, G27, G25, DFGT, Driving Force Pro) on an **ESP32‑S3** over **USB host**, and get clean, normalized inputs: steering `-1..+1`, pedals `0..1`, buttons, D‑pad, and optionally the H‑shifter gear.
 
 MIT licensed. Header‑only. Built on the excellent [EspUsbHost](https://github.com/tanakamasayuki/EspUsbHost) library.
+
+### Features
+- 🎛️ **Normalized inputs** — `steer` −1..+1, pedals 0..1, no raw‑byte wrangling
+- 🔌 **Native‑mode switch handled** — including the painful G923 PlayStation→PC switch
+- 🕹️ **Whole Driving Force family** — G29 / G923 / G920 / G27 / G25 / DFGT / DFP
+- 💡 **G923 RPM LED bar** control in one call
+- 🪶 **Header‑only**, ~1 dependency (EspUsbHost), MIT
 
 ---
 
