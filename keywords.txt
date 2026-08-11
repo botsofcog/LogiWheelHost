@@ -1,0 +1,19 @@
+# LogiWheelHost — Arduino IDE syntax highlighting
+
+LogiWheelHost	KEYWORD1
+LogiWheelInput	KEYWORD1
+
+begin	KEYWORD2
+tick	KEYWORD2
+connected	KEYWORD2
+latest	KEYWORD2
+setRpmLeds	KEYWORD2
+pressed	KEYWORD2
+
+steer	KEYWORD2
+throttle	KEYWORD2
+brake	KEYWORD2
+clutch	KEYWORD2
+buttons	KEYWORD2
+hat	KEYWORD2
+gear	KEYWORD2

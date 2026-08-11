@@ -1,0 +1,9 @@
+# Arduino / build artifacts
+/build/
+*.bin
+*.elf
+*.map
+*.hex
+# OS
+.DS_Store
+Thumbs.db
