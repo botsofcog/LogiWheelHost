@@ -52,13 +52,29 @@ See **[WIRING.md](WIRING.md)** for the full details.
 
 1. Install the dependency (Arduino IDE Library Manager, or CLI):
    ```
-   arduino-cli lib install "EspUsbHost"        # tested with 2.7.2
+   arduino-cli lib install "EspUsbHost"        # tested with 2.7.2; also builds with 2.9.0 (G923: see the patch below)
    ```
 2. Install this library: **Sketch → Include Library → Add .ZIP Library…**, or drop the folder into your Arduino `libraries/`, or:
    ```
    arduino-cli lib install --git-url https://github.com/botsofcog/LogiWheelHost
    ```
 3. In the IDE, select an **ESP32‑S3** board and leave **USB Mode** at the default OTG mode so the native USB can host.
+
+### G923 only: one small EspUsbHost patch
+
+The G923's mode-switch endpoint (`ep 0x03`) is on interface 0, but stock EspUsbHost keeps the **last** HID OUT endpoint it finds (a later interface's `ep 0x01`), so the switch command never reaches the wheel and a G923 stays in its restricted mode. Until that is changed upstream, keep the **first** HID OUT endpoint instead: in `Arduino/libraries/EspUsbHost/src/EspUsbHost.cpp`, find the place where `hasVendorOutEndpoint` is set to `true` and wrap it so it runs only once:
+
+```cpp
+if (!device->hasVendorOutEndpoint) {   // keep the FIRST HID OUT endpoint (interface 0, ep 0x03)
+  device->hasVendorInterface = true;
+  device->hasVendorOutEndpoint = true;
+  device->vendorInterfaceNumber = currentInterfaceNumber_;
+  device->vendorOutEndpointAddress = ep->bEndpointAddress;
+  device->vendorOutPacketSize = ep->wMaxPacketSize;
+}
+```
+
+The line number moves between versions (about 7561 in 2.7.2, about 9362 in 2.9.0). Re-apply it whenever the library is reinstalled or updated. Without it a G923 never switches to PC mode.
 
 ## Quick start
 
